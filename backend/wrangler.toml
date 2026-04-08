@@ -1,0 +1,12 @@
+name = "cfo-acquisition-backend"
+main = "app/main.py"
+compatibility_date = "2024-01-01"
+compatibility_flags = ["python_workers"]
+
+[vars]
+ENV = "production"
+MCISAAS_API_KEY = "sk-r73dFw8neEyxgA2PtW45R745yxmLwzBVc8vvISJHMVzQyJco"
+
+# AI Worker绑定
+[ai]
+binding = "AI"

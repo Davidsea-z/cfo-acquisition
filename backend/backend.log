@@ -1,0 +1,29 @@
+INFO:     Started server process [78201]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+✅ 获客系统后端启动
+   OpenClaw Gateway: 127.0.0.1:18789
+   使用模型: sk-r73dFw8neEyx...
+INFO:     127.0.0.1:51186 - "GET /health HTTP/1.1" 200 OK
+INFO:     218.103.161.47:0 - "GET /health HTTP/1.1" 200 OK
+❌ 商户 测试 对话异常: API错误: 429
+INFO:     218.103.161.47:0 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     218.103.161.47:0 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51977 - "OPTIONS /api/chat/stream HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51977 - "POST /api/chat/stream HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52013 - "GET /api/quick-questions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52013 - "GET /api/quick-questions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52013 - "GET /api/geocode?lat=22.284582332151928&lng=114.15522791672741 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52016 - "GET /api/local-news?district=%E4%B8%AD%E8%A5%BF%E5%8C%BA HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52013 - "GET /api/geocode?lat=22.284582332151928&lng=114.15522791672741 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52013 - "GET /api/local-news?district=%E4%B8%AD%E8%A5%BF%E5%8C%BA HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52015 - "GET /api/nearby-poi?lat=22.284582332151928&lng=114.15522791672741&radius=3000&user_type=%E9%A4%90%E9%A5%AE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52015 - "GET /api/nearby-poi?lat=22.284582332151928&lng=114.15522791672741&radius=3000&user_type=%E9%A4%90%E9%A5%AE HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52816 - "OPTIONS /api/chat/stream HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52816 - "POST /api/chat/stream HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52817 - "GET /api/nearby-poi?lat=22.284522190169938&lng=114.15525375919495&radius=3000&user_type=%E9%85%92%E5%BA%97 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [78201]

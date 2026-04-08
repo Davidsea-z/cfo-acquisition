@@ -1,0 +1,11 @@
+{
+  "name": "cfo-acquisition-backend",
+  "version": 1,
+  "build": {
+    "builder": "NIXPACKS_PYTHON"
+  },
+  "deploy": {
+    "numReplicas": 1,
+    "command": "uvicorn app.main:app --host 0.0.0.0 --port $PORT"
+  }
+}
